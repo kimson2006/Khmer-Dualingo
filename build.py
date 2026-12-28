@@ -1,5 +1,5 @@
 # words.txt -> words.js + audio.mp3 (audio/ ist nur Zwischenspeicher). Neue Wörter immer am Ende eines Themas anfügen (IDs bleiben stabil).
-import asyncio, json, os, edge_tts
+import asyncio, hashlib, json, os, edge_tts
 units=[]
 for l in open('words.txt',encoding='utf8'):
     l=l.strip()
@@ -26,5 +26,6 @@ with open('audio.mp3','wb') as f:
     for u in units:
         for w in u['words']:
             s=f.tell(); f.write(open(f"audio/{w['id']}.mp3",'rb').read()); w['a']=[s,f.tell()]
-open('words.js','w',encoding='utf8').write('const UNITS=[\n'+',\n'.join('{id:%s,name:%s,words:[\n%s]}'%(json.dumps(u['id']),json.dumps(u['name'],ensure_ascii=False),',\n'.join(json.dumps(w,ensure_ascii=False) for w in u['words'])) for u in units)+'];\n')
+v=hashlib.md5(open('audio.mp3','rb').read()).hexdigest()[:8]
+open('words.js','w',encoding='utf8').write(f"const AUDIO='audio.mp3?v={v}';\n"+'const UNITS=[\n'+',\n'.join('{id:%s,name:%s,words:[\n%s]}'%(json.dumps(u['id']),json.dumps(u['name'],ensure_ascii=False),',\n'.join(json.dumps(w,ensure_ascii=False) for w in u['words'])) for u in units)+'];\n')
 print(sum(len(u['words']) for u in units),'Wörter',len(os.listdir('audio')),'Audio')

@@ -1,3 +1,4 @@
+const AUDIO='audio.mp3?v=9710ca50';
 const UNITS=[
 {id:"all",name:"Grüezi & Alltag",words:[
 {"id": "all01", "de": "Hallo", "ch": "Hoi / Grüezi", "km": "សួស្ដី", "la": "suosdey", "a": [0, 11376]},
