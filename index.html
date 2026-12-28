@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="de-CH"><head><meta charset="utf-8">
+<title>Khmer reden</title>
+<meta name="claude:search" content="Sprachlern-App, um Khmer sprechen zu üben, ausgehend von Schweizerdeutsch und Hochdeutsch. Man hört Wörter, sagt sie laut, vergleicht mit der Audio-Aussprache und bewertet sich selbst; ein Karteikasten plant die Wiederholung. Rotes Krama-Muster und Angkor-Silhouette. Vokabeltrainer, Karteikarten, ähnlich wie Duolingo.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Nunito+Sans:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#240a12);--ink:light-dark(#33101b,#ffeef0);--soft:light-dark(#fdeaec,#3b1420);--mute:light-dark(#7a4c58,#d3a5b0);--red:#c4162f;--redd:#8f0d21;--sun:#ffc531;--link:light-dark(#b01029,#ff9aa8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,.big,button{font-family:"Baloo 2","Nunito Sans",system-ui,sans-serif;line-height:1.1}
+h1{font-size:44px;margin:0}h2{font-size:26px;margin:36px 0 12px}
+button{font-size:18px;font-weight:700;min-height:48px;border:0;border-radius:14px;padding:10px 18px;color:var(--ink);background:var(--soft);cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.go{background:var(--sun);color:#33101b;box-shadow:0 4px 0 #c98d00}.go:active{transform:translateY(3px);box-shadow:0 1px 0 #c98d00}
+.hero{position:relative;color:#fff;background:linear-gradient(#a50f2b,#ef5a3c);overflow:hidden}
+.hero svg{display:block;width:100%;height:210px}
+.hero .in{padding-top:28px}
+.in{max-width:760px;margin:auto;padding-inline:20px}
+.hero p{margin:6px 0 16px;max-width:34em}
+.stats{display:flex;gap:28px;margin:18px 0 0;font-weight:600}.stats b{font:700 30px/1 "Baloo 2",sans-serif;display:block}
+.krama{height:20px;background:repeating-linear-gradient(90deg,#c4162f 0 10px,#c4162f00 10px 20px),repeating-linear-gradient(#8f0d21 0 10px,#fff 10px 20px)}
+.units{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.units button{text-align:left;padding:14px 16px}
+.units small{display:block;font:600 14px/1.4 "Nunito Sans",sans-serif;color:var(--mute);margin:4px 0 8px}
+.bar{display:block;height:10px;border-radius:5px;background:light-dark(#f3c9cf,#5d2534);overflow:hidden}.bar i{display:block;height:100%;background:var(--red)}
+:root[data-theme=dark] .bar i{background:#ff6b7f}
+label{font-weight:600}
+input,select{font:600 16px "Nunito Sans",sans-serif;min-height:46px;padding:8px 12px;border-radius:12px;border:2px solid var(--mute);background:var(--bg);color:var(--ink)}
+#q{width:100%}
+.w{display:flex;width:100%;gap:12px;align-items:center;text-align:left;background:none;border-radius:0;border-bottom:1px solid light-dark(#f0d3d7,#4b1e2b);padding:10px 0;font-weight:400}
+.w span{flex:1;font:600 16px/1.35 "Nunito Sans",sans-serif}.w small{display:block;color:var(--mute);font-size:14px;font-weight:400}.w svg,.play svg{width:26px;height:26px;fill:var(--link);flex:none}
+.foot{color:var(--mute);font-size:14px;padding:24px 0 48px}
+#lesson{min-height:100%;display:flex;flex-direction:column}
+.top{display:flex;gap:14px;align-items:center;padding:14px 0}.top .bar{flex:1}.top button{padding:8px 14px;font-size:16px}
+#card{flex:1;display:flex;flex-direction:column;justify-content:center;gap:14px;text-align:center;padding-block:16px}
+.big{font-size:clamp(32px,8vw,48px);font-weight:700;overflow-wrap:break-word}
+.ch{font-size:20px;color:var(--mute)}.task{font-weight:700;color:var(--link)}
+.la{font:700 clamp(28px,7vw,38px)/1.15 "Baloo 2",sans-serif;color:var(--link)}
+.play{align-self:center;display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.play button{display:flex;gap:8px;align-items:center}
+.play .main{background:var(--red);color:#fff;min-height:72px;padding-inline:28px;border-radius:36px}.play .main svg{fill:#fff}
+#act{display:grid;gap:10px;padding-bottom:28px}
+.ok{background:#1c8a5a!important;color:#fff}.no{background:#33101b!important;color:#fff}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.three button{font-size:16px;padding:12px 6px}.three small{display:block;font:600 13px/1.3 "Nunito Sans",sans-serif;margin-top:3px}
+.r2{background:var(--sun);color:#33101b}.r3{background:#1c8a5a;color:#fff}
+</style></head><body>
+<main id="home">
+ <div class="hero"><div class="in"><h1>Khmer reden</h1>
+  <p id="msg"></p><button class="go" id="start">Üben</button>
+  <div class="stats"><div><b id="s1">0</b>Tage in Folge</div><div><b id="s2">0</b>sitzen sicher</div><div><b id="s3">0</b>auf der Zunge</div></div></div>
+  <svg viewBox="0 0 800 210" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><defs><path id="t" d="M-30 0C-31-32-24-48-15-66L-11-84-6-94 0-116 6-94 11-84 15-66C24-48 31-32 30 0Z"/><path id="tr" d="M0-116 6-94 11-84 15-66C24-48 31-32 30 0H6Z"/><path id="lo" d="M0-20C9-11 9-4 0 0-9-4-9-11 0-20M-3 0C-14 0-19-7-21-14-12-13-6-9-3 0M3 0C14 0 19-7 21-14 12-13 6-9 3 0"/></defs>
+  <circle cx="400" cy="92" r="78" fill="#ffc531"/>
+  <path d="M0 150Q120 118 260 146T540 142T800 138V210H0Z" fill="#d23a3a"/>
+  <g fill="#6d1030"><use href="#t" x="400" y="146" transform="translate(-80 -29.2) scale(1.2)"/><use href="#t" x="310" y="152"/><use href="#t" x="490" y="152"/><use href="#t" x="225" y="156" transform="translate(45 31) scale(.8)"/><use href="#t" x="575" y="156" transform="translate(115 31) scale(.8)"/><path d="M150 138H650V166H150ZM120 150H680V170H120Z"/></g>
+  <g fill="#4c0922"><use href="#tr" x="400" y="146" transform="translate(-80 -29.2) scale(1.2)"/><use href="#tr" x="310" y="152"/><use href="#tr" x="490" y="152"/><path d="M160 146h14v18h-14zM190 146h14v18h-14zM250 146h14v18h-14zM336 146h14v18h-14zM386 142h28v26h-28zM450 146h14v18h-14zM536 146h14v18h-14zM596 146h14v18h-14zM626 146h14v18h-14z"/></g>
+  <path d="M0 168H800V210H0Z" fill="#8f0d21"/><path d="M345 176H455V179H345ZM362 185H438V188H362ZM378 194H422V197H378Z" fill="#ffc531"/>
+  <g fill="#ffb3c0"><use href="#lo" x="90" y="196"/><use href="#lo" x="250" y="204"/><use href="#lo" x="570" y="203"/><use href="#lo" x="715" y="194"/></g></svg>
+ </div><div class="krama"></div>
+ <div class="in">
+  <button id="tongue" style="width:100%;margin-top:24px" hidden></button>
+  <h2>Themen</h2><div class="units" id="units"></div>
+  <h2>Nachschlagen</h2>
+  <input id="q" type="search" placeholder="Deutsch oder Schwiizerdütsch …" aria-label="Wort suchen"><div id="list"></div>
+  <h2>Fragen auf</h2><select id="lang" aria-label="Sprache der Fragen"><option value="ch">Schweizerdeutsch</option><option value="de">Hochdeutsch</option></select>
+  <p class="foot"><span id="sync">Dein Fortschritt wird in diesem Browser gespeichert.</span> Die Stimme ist computergeneriert, die Lautschrift eine Annäherung mit deutschen Buchstaben. Klingt ein Wort bei deiner Familie anders, gilt ihre Version.</p>
+ </div>
+</main>
+<main id="lesson" class="in" hidden>
+ <div class="top"><button id="quit">Beenden</button><span class="bar"><i id="prog"></i></span></div>
+ <div id="card" aria-live="polite"></div><div id="act"></div>
+</main>
+<script src="words.js"></script>
+<script>{
+const $=i=>document.getElementById(i),KEY='khmer1',DAY=864e5,GAP=[0,1,3,7,16,35],N=8;
+const ICON='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l6 5V4L7 9zM16 8a5 5 0 0 1 0 8zM17 3.5v2.2a7 7 0 0 1 0 12.6v2.2a9 9 0 0 0 0-17z"/></svg>';
+const ALL=UNITS.flatMap(u=>u.words),W=Object.fromEntries(ALL.map(w=>[w.id,w]));
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const shuf=a=>{a=[...a];for(let i=a.length;i>1;){const j=Math.random()*i--|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+// Fortschritt je Wort: b = Karteikasten-Fach 0-5, d = fällig ab, r = letzte Bewertung (1 weg, 2 Zunge, 3 sofort), t = Zeitstempel
+let S={w:{},days:[],lang:'ch'};
+try{S={...S,...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch{}
+let ref=null,busy=false,dirty=false;
+const today=(o=0)=>{const d=new Date();d.setDate(d.getDate()+o);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const dayStart=n=>{const d=new Date();d.setHours(4,0,0,0);d.setDate(d.getDate()+n);return +d};
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch{} dirty=true;push()}
+async function push(){if(!ref||busy||!dirty)return;busy=true;dirty=false;try{await ref.set(JSON.parse(JSON.stringify(S)))}catch{$('sync').textContent='Dein Fortschritt ist in diesem Browser gespeichert, das Konto war gerade nicht erreichbar.'}busy=false;if(dirty)setTimeout(push,500)}
+(async()=>{try{
+ const [db,user]=await Promise.all([claude.use('db'),claude.use('user')]);if(!db||!user)return;
+ const id=await user.id();if(!id)return;
+ const r=db.doc('data/users/'+id+'/progress'),snap=await r.get();
+ if(!snap.exists&&snap.metadata?.fromCache)return;
+ if(snap.exists){const o=snap.data();for(const k in o.w||{})if(!S.w[k]||o.w[k].t>S.w[k].t)S.w[k]={...o.w[k]};S.days=[...new Set([...S.days,...o.days||[]])].sort()}
+ ref=r;$('sync').textContent='Dein Fortschritt wird in deinem Claude-Konto gespeichert und ist auf allen Geräten gleich.';save();if(!$('home').hidden)home();
+}catch{}})();
+
+const au=new Audio(),urls={};let blob=null,want=null;
+// Eine Datei mit allen Aufnahmen, einmal geladen und je Wort herausgeschnitten
+(async function load(n){try{const r=await fetch('audio.mp3');if(!r.ok)throw 0;blob=await r.blob();if(want)play(...want)}catch{if(n<4)setTimeout(load,2000*n,n+1);else $('sync').textContent='Die Aufnahmen konnten nicht geladen werden. Lade die Seite neu.'}})(1);
+function play(id,slow){au.pause();if(!blob){want=[id,slow];return}want=null;
+ au.src=urls[id]??=URL.createObjectURL(blob.slice(...W[id].a,'audio/mpeg'));au.defaultPlaybackRate=au.playbackRate=slow?.65:1;au.play().catch(()=>{})}
+const main=w=>S.lang=='ch'?w.ch:w.de,sub=w=>w.ch==w.de?'':S.lang=='ch'?w.de:w.ch;
+
+const due=()=>ALL.filter(w=>S.w[w.id]&&S.w[w.id].d<=Date.now()).sort((a,b)=>S.w[a.id].d-S.w[b.id].d);
+const fresh=l=>l.filter(w=>!S.w[w.id]);
+const tongue=()=>ALL.filter(w=>S.w[w.id]&&S.w[w.id].r<3);
+function streak(){let n=0,o=S.days.includes(today())?0:-1;while(S.days.includes(today(o))){n++;o--}return n}
+function home(){
+ $('lesson').hidden=true;$('home').hidden=false;au.pause();want=null;
+ const d=due().length,t=tongue().length;
+ $('msg').textContent=d?`${d} ${d==1?'Wort wartet':'Wörter warten'} auf Wiederholung.`:fresh(ALL).length?'Hören, laut sagen, vergleichen. Eine Runde dauert ein paar Minuten.':'Alles wiederholt. Du kannst trotzdem weiterüben.';
+ $('s1').textContent=streak();$('s2').textContent=ALL.filter(w=>S.w[w.id]?.b>=3).length;$('s3').textContent=t;
+ $('tongue').hidden=!t;$('tongue').textContent=`Die ${t} Wörter üben, die noch nicht von selbst kommen`;
+ if(t==1)$('tongue').textContent='Das Wort üben, das noch nicht von selbst kommt';
+ $('units').innerHTML=UNITS.map(u=>{const n=u.words.filter(w=>S.w[w.id]).length,p=u.words.reduce((s,w)=>s+Math.min(S.w[w.id]?.b||0,3),0)/u.words.length/3*100;
+  return `<button data-u="${u.id}">${esc(u.name)}<small>${n} von ${u.words.length} geübt</small><span class="bar"><i style="width:${p}%"></i></span></button>`}).join('');
+ $('lang').value=S.lang;find();
+}
+function find(){const q=$('q').value.trim().toLowerCase();
+ $('list').innerHTML=q?ALL.filter(w=>(w.de+' '+w.ch+' '+w.la).toLowerCase().includes(q)).slice(0,30).map(w=>`<button class="w" data-p="${w.id}">${ICON}<span>${esc(main(w))}<small>${esc(sub(w))}</small></span><span>${esc(w.la)}</span></button>`).join('')||'<p>Dieses Wort ist noch nicht dabei.</p>':''}
+
+let Q=[],total=0,done=0,res={},cur=null;
+// Neues Wort: erst hören und erkennen, einige Karten später selber abrufen. Bekanntes Wort: direkt abrufen.
+function begin(words){
+ if(!words.length)return;const a=[],b=[];
+ words.forEach(w=>{if(S.w[w.id])b.push({k:'say',w});else{a.push({k:'hear',w});b.push({k:'say',w})}});
+ Q=[];const A=shuf(a);while(A.length){const g=A.splice(0,4);Q.push(...g,...shuf(g).map(x=>({k:'say',w:x.w})))}
+ Q=[...shuf(b.filter(x=>S.w[x.w.id])),...Q];
+ total=Q.length;done=0;res={};$('home').hidden=true;$('lesson').hidden=false;scrollTo(0,0);next();
+}
+const mix=()=>{const d=due().slice(0,N),f=fresh(ALL).slice(0,Math.max(0,N-d.length));let l=[...d,...f];if(!l.length)l=shuf(ALL).slice(0,N);return l};
+const unitWords=u=>{const d=shuf(u.words.filter(w=>S.w[w.id])).sort((a,b)=>S.w[a.id].d-S.w[b.id].d),f=fresh(u.words);return [...f.slice(0,N),...d].slice(0,N)};
+const buttons=id=>`<div class="play"><button class="main" data-p="${id}">${ICON}Anhören</button><button data-p="${id}" data-slow="1">Langsam</button></div>`;
+const meaning=w=>`<div><div class="big">${esc(main(w))}</div><div class="ch">${esc(sub(w))}</div></div>`;
+function next(){
+ $('prog').style.width=done/total*100+'%';cur=Q.shift();if(!cur)return finish();
+ const w=cur.w;
+ if(cur.k=='hear'){
+  const u=UNITS.find(u=>u.words.includes(w)),o=shuf([w,...shuf(u.words.filter(x=>x!==w)).slice(0,3)]);
+  $('card').innerHTML=`<div class="task">Was bedeutet das?</div>${buttons(w.id)}`;
+  $('act').innerHTML=o.map(x=>`<button data-a="${x.id}">${esc(main(x))}</button>`).join('');play(w.id);
+ }else{
+  $('card').innerHTML=`<div class="task">Sag es laut auf Khmer</div>${meaning(w)}<div class="la" id="hint"></div>`;
+  $('act').innerHTML='<button class="go" data-x="show">Auflösen</button><button data-x="hint">Tipp: Wie fängt es an?</button>';
+ }}
+function answer(id){
+ const ok=id==cur.w.id;[...$('act').children].forEach(b=>{b.disabled=true;if(b.dataset.a==cur.w.id)b.className='ok';else if(b.dataset.a==id)b.className='no'});
+ $('card').insertAdjacentHTML('beforeend',`<div class="la">${esc(cur.w.la)}</div><div>${ok?'Richtig. Sprich es nach.':'Es heisst: '+esc(main(cur.w))+'. Hör nochmals hin und sprich es nach.'}</div>`);
+ $('act').insertAdjacentHTML('beforeend','<button class="go" data-x="next">Weiter</button>');
+ if(!ok)play(cur.w.id);done++;$('act').lastChild.focus();$('act').lastChild.scrollIntoView({block:'nearest'});
+}
+function hint(){const l=cur.w.la.split(' '),f=l[0].replace(/[?!]/g,'');
+ $('hint').textContent=l.length>1?f+' …':(f.match(/^[^aeiouöü]*[aeiouöü]/)||[f[0]])[0]+' …';cur.h=true;$('act').lastChild.remove()}
+function show(){const w=cur.w;
+ $('card').innerHTML=`<div class="task">So klingt es</div>${meaning(w)}<div class="la">${esc(w.la)}</div>${buttons(w.id)}`;
+ $('act').innerHTML=`<div class="three"><button data-r="1">Weg<small>kam nicht</small></button><button class="r2" data-r="2">Auf der Zunge<small>mit Mühe</small></button><button class="r3" data-r="3">Sofort<small>kam von selbst</small></button></div>`;play(w.id)}
+function rate(r){
+ const w=cur.w,o=S.w[w.id]||{b:0},first=!res[w.id];if(cur.h&&r==3)r=2;
+ if(first){const b=r==3?Math.min(o.b+1,5):r==2?1:0;S.w[w.id]={b,r,d:b?dayStart(GAP[b]):Date.now(),t:Date.now()};res[w.id]=r}
+ else if(r==3&&!o.b)S.w[w.id]={...o,b:1,d:dayStart(1),t:Date.now()};
+ if(!S.days.includes(today()))S.days=[...S.days,today()].slice(-400);
+ save();
+ // Nicht sofort gewusst: kommt in dieser Runde nochmals, höchstens dreimal
+ const n=(cur.n||0)+1;if(r<3&&n<3){Q.splice(Math.min(3,Q.length),0,{k:'say',w,n});total++}
+ done++;next();
+}
+function finish(){
+ $('prog').style.width='100%';const e=Object.entries(res),c=n=>e.filter(x=>x[1]==n).length,m=e.filter(x=>x[1]<3).map(x=>W[x[0]]);
+ $('card').innerHTML=`<div class="big">Runde geschafft</div><div>${c(3)} sofort, ${c(2)} auf der Zunge, ${c(1)} weg</div>${m.length?`<div style="text-align:left"><b>Die kommen bald wieder:</b>${m.map(w=>`<button class="w" data-p="${w.id}">${ICON}<span>${esc(main(w))}</span><span>${esc(w.la)}</span></button>`).join('')}</div>`:''}`;
+ $('act').innerHTML='<button class="go" data-x="more">Noch eine Runde</button><button data-x="home">Zur Übersicht</button>';
+}
+let last=mix;
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if(d.p)play(d.p,d.slow);else if(d.a)answer(d.a);else if(d.r)rate(+d.r);
+ else if(d.u){last=()=>unitWords(UNITS.find(u=>u.id==d.u));begin(last())}
+ else if(d.x)({show,hint,next,home,more:()=>{const l=last();l.length?begin(l):home()}})[d.x]();
+ else if(b.id=='start'){last=mix;begin(mix())}
+ else if(b.id=='tongue'){last=()=>shuf(tongue()).slice(0,N);begin(last())}
+ else if(b.id=='quit')home()});
+$('q').addEventListener('input',find);$('lang').addEventListener('change',e=>{S.lang=e.target.value;save();home()});
+home();
+}</script></body></html>

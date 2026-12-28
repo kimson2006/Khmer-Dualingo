@@ -1,0 +1,256 @@
+# all|Grüezi & Alltag
+Hallo|Hoi / Grüezi|សួស្ដី|suosdey
+Danke|Merci|អរគុណ|orkun
+Gern geschehen / Macht nichts|Scho guet|មិនអីទេ|men ey tee
+Entschuldigung|Sorry / Exgüsi|សុំទោស|som toh
+Ja (sagt ein Mann)|Ja (seit en Maa)|បាទ|baat
+Ja (sagt eine Frau)|Ja (seit e Frau)|ចាស|tschaah
+Nein|Nei|ទេ|tee
+Wie geht es dir?|Wie gaht's der?|សុខសប្បាយទេ?|sok sabaay tee?
+Mir geht es gut|Mir gaht's guet|ខ្ញុំសុខសប្បាយ|khnjom sok sabaay
+Auf Wiedersehen|Uf Widerluege|លាហើយ|lie haoy
+Ich verstehe|Ich verstah's|ខ្ញុំយល់|khnjom jol
+Ich verstehe nicht|Ich verstah's nöd|ខ្ញុំមិនយល់ទេ|khnjom men jol tee
+Bitte sprich langsam|Red bitte langsam|សូមនិយាយយឺតៗ|soum nijiej jööt jööt
+Wie sagt man das auf Khmer?|Wie seit mer das uf Khmer?|និយាយជាភាសាខ្មែរថាម៉េច?|nijiej tschie phiesaa khmae thaa metsch?
+Ich habe es vergessen|Ich ha's vergässe|ខ្ញុំភ្លេចហើយ|khnjom phletsch haoy
+# fam|Familie
+Mama|Mami|ម៉ាក់|mak
+Papa|Papi|ប៉ា|paa
+Älterer Bruder|Grosse Brüeder|បងប្រុស|bong proh
+Ältere Schwester|Grossi Schwöschter|បងស្រី|bong srey
+Jüngerer Bruder|Chline Brüeder|ប្អូនប្រុស|p'oun proh
+Jüngere Schwester|Chlini Schwöschter|ប្អូនស្រី|p'oun srey
+Grossmutter|Grosi|យាយ|jiej
+Grossvater|Grosspapi|តា|taa
+Kind (Sohn oder Tochter)|Chind|កូន|koun
+Ehemann|Maa|ប្ដី|pdey
+Ehefrau|Frau|ប្រពន្ធ|propon
+Onkel (jünger als die Eltern)|Unkel|ពូ|puu
+Tante (jünger als die Eltern)|Tante|មីង|ming
+Freund / Freundin|Kolleg / Kollegin|មិត្តភក្ដិ|mit pheak
+Familie|Familie|គ្រួសារ|kruosaa
+Ich liebe meine Familie|Ich ha mini Familie gärn|ខ្ញុំស្រឡាញ់គ្រួសារខ្ញុំ|khnjom srolanj kruosaa khnjom
+Hast du Geschwister?|Häsch Gschwüschterti?|មានបងប្អូនទេ?|mien bong p'oun tee?
+# ess|Essen & Trinken
+Reis (gekocht)|Riis|បាយ|baay
+Wasser|Wasser|ទឹក|tök
+Essen (Verb)|Ässe|ញ៉ាំ|njam
+Trinken|Trinke|ផឹក|phök
+Fleisch|Fleisch|សាច់|satsch
+Fisch|Fisch|ត្រី|trey
+Huhn|Poulet / Huehn|មាន់|moan
+Schwein|Säuli|ជ្រូក|tschruuk
+Ei|Ei|ពងមាន់|pong moan
+Gemüse|Gmües|បន្លែ|bonlae
+Früchte|Frücht|ផ្លែឈើ|phlae tschhöö
+Mango|Mango|ស្វាយ|swaay
+Banane|Banane|ចេក|tscheek
+Salz|Salz|អំបិល|ombel
+Zucker|Zucker|ស្ករ|skoo
+Lecker|Fein|ឆ្ងាញ់|tschnganj
+Ich habe Hunger|Ich ha Hunger|ខ្ញុំឃ្លានបាយ|khnjom khlien baay
+Ich bin satt|Ich ha gnueg / bi satt|ខ្ញុំឆ្អែតហើយ|khnjom tsch'aet haoy
+Hast du schon gegessen?|Häsch scho ggässe?|ញ៉ាំបាយហើយឬនៅ?|njam baay haoy rö nöw?
+Komm essen!|Chum cho ässe!|មកញ៉ាំបាយ!|mook njam baay!
+# tun|Was man tut
+Gehen|Gah|ទៅ|töw
+Kommen|Cho|មក|mook
+Schlafen|Schlafe / pfuse|គេង|keeng
+Sprechen|Rede|និយាយ|nijiej
+Zuhören|Zuelose|ស្ដាប់|sdap
+Schauen|Luege|មើល|möl
+Machen|Mache|ធ្វើ|thwöö
+Arbeiten|Schaffe|ធ្វើការ|thwöö kaa
+Kaufen|Chaufe / poschte|ទិញ|tenj
+Geben|Gäh|ឱ្យ|aoy
+Nehmen|Näh|យក|jook
+Warten|Warte|ចាំ|tscham
+Helfen|Hälfe|ជួយ|tschuoy
+Wissen|Wüsse|ដឹង|döng
+Suchen|Sueche|រក|rook
+Lernen|Lerne|រៀន|rien
+Sitzen|Sitze / hocke|អង្គុយ|ongkuy
+Lachen|Lache|សើច|saötsch
+Weinen|Briegge / hüüle|យំ|jom
+Etwas mögen|Öppis gärn ha|ចូលចិត្ត|tschoul tschet
+# fra|Fragen & Personen
+Was ist das?|Was isch das?|នេះជាអ្វី?|nih tschie awey?
+Wer?|Wer?|អ្នកណា?|neak naa?
+Wo?|Wo?|នៅឯណា?|nöw ae naa?
+Wann?|Wänn?|ពេលណា?|peel naa?
+Warum?|Wieso?|ហេតុអ្វី?|haet awey?
+Wie?|Wie?|យ៉ាងម៉េច?|jaang metsch?
+Wie viel?|Wie vill?|ប៉ុន្មាន?|ponmaan?
+Wohin gehst du?|Wo gahsch ane?|ទៅណា?|töw naa?
+Was machst du?|Was machsch?|ធ្វើអី?|thwöö ey?
+Wie heisst du?|Wie heissisch?|ឈ្មោះអី?|tschmuoh ey?
+Ich|Ich|ខ្ញុំ|khnjom
+Wir|Mir|យើង|jööng
+Er / Sie (respektvoll)|Är / Sie|គាត់|koat
+Hier|Da|នៅទីនេះ|nöw tii nih
+Dort|Det|នៅទីនោះ|nöw tii nuh
+# hau|Zuhause
+Haus|Huus|ផ្ទះ|phteah
+Zimmer|Zimmer|បន្ទប់|bontup
+Küche|Chuchi|ផ្ទះបាយ|phteah baay
+Badezimmer / WC|Badzimmer / WC|បន្ទប់ទឹក|bontup tök
+Tür|Türe|ទ្វារ|twie
+Fenster|Fänschter|បង្អួច|bong-uotsch
+Tisch|Tisch|តុ|tok
+Stuhl|Stuel|កៅអី|kaw-ey
+Bett|Bett|គ្រែ|kree
+Löffel|Löffel|ស្លាបព្រា|slaap prie
+Teller|Täller|ចាន|tschaan
+Messer|Mässer|កាំបិត|kambet
+Schlüssel|Schlüssel|កូនសោ|koun sao
+Licht / Feuer|Liecht / Füür|ភ្លើង|phlöng
+Öffnen|Ufmache|បើក|baök
+Schliessen|Zuemache|បិទ|bet
+Putzen|Putze|សម្អាត|som-aat
+Kleider waschen|Wösche|បោកខោអាវ|baok khao aaw
+# kör|Körper & Gesundheit
+Kopf|Chopf|ក្បាល|kbaal
+Haare|Haar|សក់|sok
+Auge|Aug|ភ្នែក|phneek
+Ohr|Ohr|ត្រចៀក|trotschiek
+Nase|Nase|ច្រមុះ|tschromoh
+Mund|Muul|មាត់|moat
+Zahn|Zahn|ធ្មេញ|thmenj
+Hand / Arm|Hand / Arm|ដៃ|day
+Bein / Fuss|Bei / Fuess|ជើង|tschöng
+Bauch|Buuch|ពោះ|puoh
+Rücken|Rugge|ខ្នង|khnoong
+Herz|Härz|បេះដូង|behdoung
+Krank / es tut weh|Chrank / es tuet weh|ឈឺ|tschhöö
+Ich habe Kopfschmerzen|Ich ha Chopfweh|ខ្ញុំឈឺក្បាល|khnjom tschhöö kbaal
+Ich habe Bauchschmerzen|Ich ha Buuchweh|ខ្ញុំឈឺពោះ|khnjom tschhöö puoh
+Medikament|Medi|ថ្នាំ|thnam
+Arzt / Ärztin|Dokter|គ្រូពេទ្យ|kruu peet
+Erschöpft|Kaputt / fix und fertig|ហត់|hot
+# zah|Zahlen
+Eins|Eis|មួយ|muoy
+Zwei|Zwei|ពីរ|pii
+Drei|Drü|បី|bey
+Vier|Vier|បួន|buon
+Fünf|Foif|ប្រាំ|pram
+Sechs|Sächs|ប្រាំមួយ|pram muoy
+Sieben|Sibe|ប្រាំពីរ|pram pii
+Acht|Acht|ប្រាំបី|pram bey
+Neun|Nün|ប្រាំបួន|pram buon
+Zehn|Zäh|ដប់|dop
+Zwanzig|Zwänzg|ម្ភៃ|mphey
+Hundert|Hundert|មួយរយ|muoy rooy
+Tausend|Tuusig|មួយពាន់|muoy poan
+Wie viel kostet das?|Was choschtet das?|ថ្លៃប៉ុន្មាន?|thlay ponmaan?
+# zei|Zeit
+Heute|Hüt|ថ្ងៃនេះ|thngay nih
+Morgen (der nächste Tag)|Morn|ថ្ងៃស្អែក|thngay s'aek
+Gestern|Geschter|ម្សិលមិញ|mselmenj
+Jetzt|Jetzt|ឥឡូវនេះ|eylouw nih
+Gleich / in Kürze|Grad / gli|បន្តិចទៀត|bontetsch tiet
+Am Morgen|Am Morge|ពេលព្រឹក|peel prök
+Am Abend|Am Abig|ពេលល្ងាច|peel lngietsch
+Nacht|Nacht|យប់|jup
+Woche|Wuche|អាទិត្យ|aatit
+Monat|Monet|ខែ|khae
+Jahr|Jahr|ឆ្នាំ|tschnam
+Jeden Tag|Jede Tag|រាល់ថ្ងៃ|roal thngay
+Früher / vorher|Früener|ពីមុន|pii mun
+Lange (Zeit)|Lang|យូរ|juu
+Wie spät ist es?|Was isch für Ziit?|ម៉ោងប៉ុន្មាន?|maong ponmaan?
+# eig|Wie etwas ist
+Gross|Gross|ធំ|thom
+Klein|Chli|តូច|toutsch
+Schön / sauber|Schön / suuber|ស្អាត|s'aat
+Heiss|Heiss|ក្ដៅ|kdaw
+Kalt|Chalt|ត្រជាក់|trotscheak
+Gut|Guet|ល្អ|l'oo
+Schlecht|Schlächt|អាក្រក់|aakrok
+Neu|Neu|ថ្មី|thmey
+Alt|Alt|ចាស់|tschah
+Teuer|Tüür|ថ្លៃ|thlay
+Billig|Billig|ថោក|thaok
+Schnell|Schnäll|លឿន|lüen
+Langsam|Langsam|យឺត|jööt
+Schwer (Gewicht)|Schwär|ធ្ងន់|thngun
+Leicht (Gewicht)|Liecht|ស្រាល|sraal
+Viel|Vill|ច្រើន|tschraön
+Wenig|Wenig|តិច|tetsch
+Schwierig|Schwirig|ពិបាក|pibaak
+Einfach|Eifach|ងាយ|ngiey
+Nah|Nöch|ជិត|tschit
+Weit weg|Wiit weg|ឆ្ងាយ|tschngaay
+# gef|Gefühle
+Glücklich / sich freuen|Glücklich / sich freue|សប្បាយចិត្ត|sabaay tschet
+Traurig / bedrückt|Truurig|ពិបាកចិត្ត|pibaak tschet
+Wütend|Hässig|ខឹង|khöng
+Angst haben|Schiss ha|ខ្លាច|khlaatsch
+Schläfrig|Müed|ងងុយគេង|ngo-nguy keeng
+Vermissen|Vermisse|នឹក|nök
+Lieben|Liebe|ស្រឡាញ់|srolanj
+Schüchtern / sich schämen|Schüüch|អៀន|ien
+Gelangweilt / genervt|Glangwiilet / gnervt|ធុញ|thunj
+Sich Sorgen machen|Sich Sorge mache|បារម្ភ|baarom
+Hoffen|Hoffe|សង្ឃឹម|songkhöm
+Vergessen|Vergässe|ភ្លេច|phletsch
+Sich erinnern / in den Sinn kommen|In Sinn cho|នឹកឃើញ|nök khöönj
+Ich vermisse dich|Ich vermiss di|ខ្ញុំនឹកអ្នក|khnjom nök neak
+Mach dir keine Sorgen|Mach der kei Sorge|កុំបារម្ភ|kom baarom
+# weg|Unterwegs
+Strasse / Weg|Strass / Wäg|ផ្លូវ|phlouw
+Auto|Auto|ឡាន|laan
+Motorrad|Töff|ម៉ូតូ|moutou
+Fahrrad|Velo|កង់|kong
+Flugzeug|Flugi|យន្តហោះ|jon hoh
+Markt|Märt|ផ្សារ|phsaa
+Schule|Schuel|សាលារៀន|saalaa rien
+Spital|Spital|មន្ទីរពេទ្យ|montii peet
+Links|Links|ឆ្វេង|tschweeng
+Rechts|Rächts|ស្ដាំ|sdam
+Geradeaus|Gradus|ត្រង់|trong
+Anhalten|Ahalte|ឈប់|tschhup
+Geld|Gäld|លុយ|luy
+Dorf|Dorf|ភូមិ|phuum
+Stadt|Stadt|ក្រុង|krong
+Kambodscha (umgangssprachlich)|Kambodscha|ស្រុកខ្មែរ|srok khmae
+Ich will nach Hause gehen|Ich wott hei|ខ្ញុំចង់ទៅផ្ទះ|khnjom tschong töw phteah
+Das ist zu teuer|Das isch z tüür|ថ្លៃពេក|thlay peek
+# nat|Tiere & Natur
+Hund|Hund|ឆ្កែ|tschkae
+Katze|Chatz / Büsi|ឆ្មា|tschmaa
+Kuh|Chueh|គោ|koo
+Büffel|Büffel|ក្របី|krobey
+Vogel|Vogel|បក្សី|baksey
+Elefant|Elefant|ដំរី|domrey
+Affe|Aff|ស្វា|swaa
+Schlange|Schlange|ពស់|puoh
+Mücke|Mugge|មូស|muuh
+Regen|Räge|ភ្លៀង|phlieng
+Sonne|Sunne|ព្រះអាទិត្យ|preah aatit
+Wind|Wind|ខ្យល់|khjol
+Baum|Baum|ដើមឈើ|daöm tschhöö
+Blume|Blueme|ផ្កា|phkaa
+Fluss|Fluss|ទន្លេ|tonlee
+Meer|Meer|សមុទ្រ|samot
+Berg|Bärg|ភ្នំ|phnom
+Reisfeld|Riisfäld|ស្រែ|srae
+# sat|Sätze bauen
+Ich möchte …|Ich wett …|ខ្ញុំចង់|khnjom tschong
+Ich kann …|Ich cha …|ខ្ញុំអាច|khnjom aatsch
+Ich brauche …|Ich bruuche …|ខ្ញុំត្រូវការ|khnjom trouw kaa
+Ich habe …|Ich ha …|ខ្ញុំមាន|khnjom mien
+Ich habe kein …|Ich ha kei …|ខ្ញុំអត់មាន|khnjom ot mien
+Aber|Aber|ប៉ុន្តែ|pontae
+Und|Und|និង|nöng
+Weil|Wil|ព្រោះ|pruoh
+Wenn / falls|Wänn / falls|បើ|baö
+Zusammen|Zäme|ជាមួយគ្នា|tschie muoy knie
+Auch|Au|ដែរ|dae
+Vielleicht|Vilicht|ប្រហែល|prohael
+Noch nicht|No nöd|មិនទាន់|men toan
+Noch einmal|Nomal|ម្ដងទៀត|mdoong tiet
+Warte kurz|Wart schnäll|ចាំបន្តិច|tscham bontetsch
+Ich weiss es nicht|Ich weiss es nöd|ខ្ញុំមិនដឹងទេ|khnjom men döng tee
+Kannst du mir helfen?|Chasch mer hälfe?|ជួយខ្ញុំបានទេ?|tschuoy khnjom baan tee?
+Komm, wir gehen essen|Chum, mir gönd go ässe|តោះទៅញ៉ាំបាយ|toh töw njam baay
